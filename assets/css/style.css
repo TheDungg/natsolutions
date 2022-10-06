@@ -97,7 +97,7 @@ theme.
   /*App landing global area*/
   /*----------------------------------------------------*/
   .logo-menu{
-    width: 160px;
+    width: 106px !important;
     height: auto;
   }
   .logo-menu-m{

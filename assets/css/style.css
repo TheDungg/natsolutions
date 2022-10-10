@@ -168,8 +168,9 @@ theme.
     color: #6b6b84 !important;
   }
   .mh5{
-    color: #d4d4d4 !important;
+    color: #5c5b5b !important;
     font-size: 22px !important;
+    font-weight: 500;
   }
   .flaticon-loupe:before {
     content: "\f10d";
@@ -303,7 +304,8 @@ theme.
     position: fixed;
     border-radius: 100%;
     line-height: 55px;
-    background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%);
+    /* background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%); */
+    background-image: linear-gradient(-45deg, #b7b7b7 18%, #6d8cf8 100%);
   }
   .ei-scrollup i {
     color: #fff;
@@ -498,7 +500,7 @@ theme.
   }
 
   .main-header-eight .appheader-content .navigation-eight {
-    color: #fff;
+    color: rgb(0, 0, 0);
     font-weight: 500;
     display: inline-block;
     font-family: "Nunito", sans-serif;
@@ -658,7 +660,7 @@ theme.
 Sticky Menu
 -------------------------------- */
 .eisticky-menu-bg-overlay {
-  background-color: #9c00e2;
+  background-color: #6d8cf8;
   animation-duration: 0.7s;
   animation-fill-mode: both;
   animation-name: fadeInDown;
@@ -682,7 +684,7 @@ Sticky Menu
   overflow: visible;
   background: #6d8cf8;
   padding: 170px 0px 250px;
-  background: linear-gradient(to right, #c12dd1, #6d8cf8);
+  background: linear-gradient(to right, #f1f1f1, #6d8cf8);
 }
 
 .eight-banner-section:after {
@@ -731,7 +733,7 @@ Sticky Menu
   border-radius: 50px;
   margin-right: 20px;
   border-top-right-radius: 0;
-  background-color: #ff00d6;
+  background-color: #f1f1f1;
 }
 
 .eight-banner-section .eight-banner-content .banner-content-box .ei-banner-btn a:nth-child(1) i {
@@ -777,9 +779,9 @@ Sticky Menu
 }
 
 .eight-banner-section .eight-banner-content h1 {
-  color: #fff;
+  color: #158fc9;
   font-size: 72px;
-  font-weight: 700;
+  font-weight: 750 !important;
   line-height: 1.083;
   padding-bottom: 20px;
 }
@@ -790,7 +792,7 @@ Sticky Menu
 
 .eight-banner-section .eight-banner-content p {
   font-size: 19px;
-  color: #fff;
+  color: #9d9d9d;
 }
 
 .eight-banner-section .eight-banner-content .ei-banner-review ul {
@@ -845,7 +847,8 @@ Sticky Menu
   height: 100%;
   bottom: -1px;
   background: #6d8cf8;
-  background: linear-gradient(to right, #c12dd1, #6d8cf8);
+  background: linear-gradient(to right, #f1f1f1, #6d8cf8);
+  /* background: linear-gradient(to right, #c12dd1, #6d8cf8); */
 }
 
 .bgTop {
@@ -8624,7 +8627,8 @@ Sticky Menu
   position: fixed;
   border-radius: 100%;
   line-height: 55px;
-  background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%);
+  /* background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%); */
+  background-image: linear-gradient(-45deg, #b7b7b7 18%, #6d8cf8 100%);
 }
 
 .saas-classic-scrollup i {
@@ -9858,7 +9862,8 @@ Sticky Menu
   border-radius: 8px;
   transform: scale(0.5);
   transition: 0.4s all ease-in-out;
-  background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%);
+  /* background-image: linear-gradient(-45deg, #e511e6 32%, #6b2c94 100%); */
+  background-image: linear-gradient(-45deg, #b7b7b7 18%, #6d8cf8 100%);
 }
 
 .s2-pricing_section .s2-pricing_item .s2-pricing_price .s2-pricing_text {

@@ -660,7 +660,7 @@ theme.
 Sticky Menu
 -------------------------------- */
 .eisticky-menu-bg-overlay {
-  background-color: #6d8cf8;
+  background-color: white;
   animation-duration: 0.7s;
   animation-fill-mode: both;
   animation-name: fadeInDown;
@@ -3383,7 +3383,7 @@ Sticky Menu
 
   .eight-banner-section .eight-banner-content .banner-content-box .ei-banner-btn a:nth-child(1) {
     height: 45px;
-    width: 150px;
+    width: 191px;
     line-height: 45px;
   }
 
